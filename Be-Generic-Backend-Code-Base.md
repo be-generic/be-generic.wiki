@@ -1,5 +1,3 @@
-# Be-Generic Backend Code Base
-  
 ### Description
 Be-Generic Backend Code Base is code base used to help backend developer automate CRUD functions based on ERM-UML transformation. The point of this project is not to completely remove work from backend developers, but to help them with productivity by automating as much mundane coding of standard CRUD operations as possible. Instead of worrying about security, efficiency and correctness of standard CRUD operations behind REST API endpoints, they can use their time implementing projects specifics or non-standard CRUD operations.
 
