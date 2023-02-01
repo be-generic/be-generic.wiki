@@ -27,7 +27,7 @@ Same as with role-level security, row-level security can be defined using the ta
  - ViewFilter - If set, represents view row-level security
  - EditFilter - If set, represents edit row-level security
 
-Both filter columns should represent a valid [Filter JSON Object](https://github.com/be-generic/docstest/wiki/Filter-JSON-Object), where $user can be passed as filter value to filter by current users username and $role to filter by role name.
+Both filter columns should represent a valid [Filter JSON Object](https://github.com/be-generic/be-generic/wiki/Filter-JSON-Object), where $user can be passed as filter value to filter by current users username and $role to filter by role name.
 
 > ⚠️ **Warning** ⚠️
 >
