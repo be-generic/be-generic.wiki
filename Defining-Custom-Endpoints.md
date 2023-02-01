@@ -5,7 +5,7 @@ They are defined in the table gba.Endpoint using the following columns:
  - EndpointPath - the path to access the endpoint. Path need to be composed of at least 3 components (for example: employee/with-manager/flat)
  - StartingEntityId - Id of the Entity where path querying will start
  - RoleId - Id of the role which can access the endpoint. If null any user can use the endpoint, even unauthenticated users
- - Filter - Predefined [Filter JSON Object](https://github.com/be-generic/docstest/wiki/Filter-JSON-Object) to filter returned entities with placeholders that will be (safely) replaced with query parameters as strings, starting with $ and name of the query parameter
+ - Filter - Predefined [Filter JSON Object](https://github.com/be-generic/be-generic/wiki/Filter-JSON-Object) to filter returned entities with placeholders that will be (safely) replaced with query parameters as strings, starting with $ and name of the query parameter
  - DefaultPageNumber - Predefined page number
  - DefaultPageSize - Predefined page size
  - DefaultSortOrderProperty - Predefined Front-End property that is used to sort the data
