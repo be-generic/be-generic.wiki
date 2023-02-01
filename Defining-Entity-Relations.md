@@ -1,6 +1,6 @@
 ### Defining Entity Relations
 
-To define one-to-many and one-to-one relation between entities, please consult columns ReferencingEntityId, RelatedPropertyName and DisplayInRelatedEntityBaseModel on the page [Defining Entities](https://github.com/be-generic/docstest/wiki/Defining-Entities).
+To define one-to-many and one-to-one relation between entities, please consult columns ReferencingEntityId, RelatedPropertyName and DisplayInRelatedEntityBaseModel on the page [Defining Entities](https://github.com/be-generic/be-generic/wiki/Defining-Entities).
 
 To define many-to-many relation between entities, table gba.EntityRelation needs to be used with the following columns:
  - CrossTableName - Name of table that represents the relation in the database
