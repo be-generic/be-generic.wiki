@@ -10,7 +10,7 @@ Entity is defined first by entering a new object in the entities array, where ea
  - controllerName - Endpoint used to perform CRUD on this entity
  - tableName - Name of the SQL table that represents root for this Entity
  - objectName - Name of the object used to differentiate it from other Entities that rely on the same table (for example Employee table is used for EmployeeDTO and ManagerDTO, but we want to display different data for each DTO object)
- - softDeleteColumn - SQL column of type BIT which tells us if entry is active. Generated EF and Be-Generic Backend backend will filter out any entry that is not active anymore. If you're using this, we would recommend partitioning the entity table by this column to improve performance
+ - softDeleteColumn - Name of SQL column of type BIT which tells us if entry is active. Generated EF and Be-Generic Backend backend will filter out any entry that is not active anymore. If you're using this, we would recommend partitioning the entity table by this column to improve performance
 
 > ⚠️ **Warning** ⚠️
 >
